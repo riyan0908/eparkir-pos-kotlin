@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750693353915",
+    "project_id": "eparkir-pos",
+    "storage_bucket": "eparkir-pos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750693353915:android:73df11fc8a48578613dc9e",
+        "android_client_info": {
+          "package_name": "id.eparkir.pos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaRKu2QltZbwK1Rmr5Bp5tOaYETDyC7j4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
