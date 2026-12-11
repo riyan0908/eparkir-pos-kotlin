@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "eparkir-pos-kotlin"
 include(":app")
+
